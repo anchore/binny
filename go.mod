@@ -14,7 +14,7 @@ require (
 	github.com/anchore/go-logger v0.2.0
 	github.com/chainguard-dev/yam v0.2.73
 	github.com/charmbracelet/bubbles v1.0.1
-	github.com/charmbracelet/bubbletea v1.3.10
+	github.com/charmbracelet/bubbletea v1.3.11
 	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/creack/pty v1.1.24
 	github.com/cyphar/filepath-securejoin v0.7.0
