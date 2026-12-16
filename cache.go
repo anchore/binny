@@ -221,13 +221,19 @@ func (c *Cache) read(name, version, fingerprint string) (*CacheEntry, error) {
 	}
 
 	entry := &CacheEntry{Name: name, Version: version, Fingerprint: fingerprint, Dir: c.EntryDir(name, version, fingerprint)}
-	contents, err := os.ReadFile(filepath.Join(entry.Dir, cacheEntryFile))
+	// open the dir before reading its entry file, so a racing install renaming an entry into place (or a delete renaming
+	// one away) can't make a missing file and an existing dir look like a dir binny did not create
+	dir, err := os.OpenRoot(entry.Dir)
 	if errors.Is(err, os.ErrNotExist) {
-		if _, statErr := os.Stat(entry.Dir); errors.Is(statErr, os.ErrNotExist) {
-			return nil, nil
-		} else if statErr != nil {
-			return nil, statErr
-		}
+		return nil, nil
+	}
+	if err != nil {
+		return nil, err
+	}
+	defer dir.Close()
+
+	contents, err := dir.ReadFile(cacheEntryFile)
+	if errors.Is(err, os.ErrNotExist) {
 		// the entry file is written before an entry is renamed into place, so binny did not make this dir
 		return nil, fmt.Errorf("%q is where a cache entry belongs but has no %s, so binny did not create it: remove it by hand", entry.Dir, cacheEntryFile)
 	}
