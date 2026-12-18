@@ -68,8 +68,8 @@ github.com/bodgit/sevenzip v1.6.1/go.mod h1:GVoYQbEVbOGT8n2pfqCIMRUaRjQ8F9oSqoBE
 github.com/bodgit/windows v1.0.1 h1:tF7K6KOluPYygXa3Z2594zxlkbKPAOvqr97etrGNIz4=
 github.com/bodgit/windows v1.0.1/go.mod h1:a6JLwrB4KrTR5hBpp8FI9/9W9jJfeQ2h4XDXU74ZCdM=
 github.com/census-instrumentation/opencensus-proto v0.2.1/go.mod h1:f6KPmirojxKA12rnyqOA5BBL4O983OfeGPqjHWSTneU=
-github.com/chainguard-dev/yam v0.2.73 h1:ClP987lLsJS2ugW9EKkEZM5aK1PJgHcJq93hegfEw88=
-github.com/chainguard-dev/yam v0.2.73/go.mod h1:k252QbClUkNnmdlrFpAlBoSz+C7ZV0GJX6gIIFfHp3w=
+github.com/chainguard-dev/yam v0.2.75 h1:ogn/mSk+vEhuoGHP716n5XPO7oarxS54o7uS5W+jTO0=
+github.com/chainguard-dev/yam v0.2.75/go.mod h1:k252QbClUkNnmdlrFpAlBoSz+C7ZV0GJX6gIIFfHp3w=
 github.com/charmbracelet/bubbles v1.0.1 h1:qs8FBY+RDyVk8jjBpRrgD/nHByC4H/zmMKjYA2zmrSw=
 github.com/charmbracelet/bubbles v1.0.1/go.mod h1:frF1RaGf3Mz2DyR4s/oORhQ9ifUyAmglYkSF0JtV5Jc=
 github.com/charmbracelet/bubbletea v1.3.11 h1:WwUn0joW0ZisQUYyXsBHcl2LJTOzq9vSevGgDLe0KXk=
