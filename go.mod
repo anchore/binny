@@ -12,7 +12,7 @@ require (
 	github.com/anchore/clio v0.1.2
 	github.com/anchore/fangs v0.1.1
 	github.com/anchore/go-logger v0.2.0
-	github.com/chainguard-dev/yam v0.2.73
+	github.com/chainguard-dev/yam v0.2.75
 	github.com/charmbracelet/bubbles v1.0.1
 	github.com/charmbracelet/bubbletea v1.3.11
 	github.com/charmbracelet/lipgloss v1.1.1
