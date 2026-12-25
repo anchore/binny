@@ -22,7 +22,7 @@ require (
 	github.com/gkampitakis/go-snaps v0.5.26
 	// pinned past v5.19.2 for the commondir file handle close (go-git 4253959), which windows needs
 	// to be able to clean up a linked worktree. move back to a tagged version once v5.19.3 is out.
-	github.com/go-git/go-git/v5 v5.19.4
+	github.com/go-git/go-git/v5 v5.19.5
 	github.com/google/go-cmp v0.7.0
 	github.com/google/shlex v0.0.0-20191202100458-e7afc7fbc510
 	github.com/google/yamlfmt v0.21.0
