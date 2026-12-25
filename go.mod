@@ -28,7 +28,7 @@ require (
 	github.com/google/yamlfmt v0.21.0
 	github.com/hashicorp/go-multierror v1.1.1
 	github.com/hashicorp/go-retryablehttp v0.7.8
-	github.com/itchyny/gojq v0.12.20
+	github.com/itchyny/gojq v0.12.21
 	github.com/jedib0t/go-pretty v4.3.0+incompatible
 	github.com/mholt/archives v0.1.5
 	github.com/mitchellh/hashstructure/v2 v2.0.2
