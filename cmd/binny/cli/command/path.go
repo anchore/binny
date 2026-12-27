@@ -3,6 +3,7 @@ package command
 import (
 	"fmt"
 	"io"
+	"os"
 	"path/filepath"
 
 	"github.com/scylladb/go-set/strset"
@@ -59,6 +60,9 @@ func runPath(cfg PathConfig, name string, out io.Writer) error {
 	fullPath, err := filepath.Abs(entries[0].Path())
 	if err != nil {
 		return fmt.Errorf("unable to resolve path to tool: %w", err)
+	}
+	if _, err := os.Stat(fullPath); err != nil {
+		return fmt.Errorf("tool path is not available: %w", err)
 	}
 
 	_, err = fmt.Fprintln(out, fullPath)

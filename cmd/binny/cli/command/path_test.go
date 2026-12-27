@@ -38,3 +38,20 @@ func TestRunPathRequiresInstalledTool(t *testing.T) {
 	require.ErrorContains(t, err, "no tool installed with name: missing")
 	require.Empty(t, out.String())
 }
+
+func TestRunPathRequiresAvailableBinary(t *testing.T) {
+	root := t.TempDir()
+	store, err := binny.NewStore(root)
+	require.NoError(t, err)
+	source := filepath.Join(t.TempDir(), "demo")
+	require.NoError(t, os.WriteFile(source, []byte("#!/bin/sh\n"), 0o755))
+	require.NoError(t, store.AddTool("demo", "1.0.0", source))
+	require.NoError(t, os.Remove(filepath.Join(root, "demo")))
+
+	cfg := PathConfig{Core: option.DefaultCore()}
+	cfg.Root = root
+	var out bytes.Buffer
+	err = runPath(cfg, "demo", &out)
+	require.ErrorContains(t, err, "tool path is not available")
+	require.Empty(t, out.String())
+}
