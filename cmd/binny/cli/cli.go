@@ -65,6 +65,7 @@ func New(id clio.Identification) clio.Application {
 		command.Install(app),
 		command.Check(app),
 		command.Run(app),
+		command.Path(app),
 		command.Update(app),
 		command.List(app),
 		command.Cache(app),

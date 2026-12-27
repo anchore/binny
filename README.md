@@ -54,6 +54,7 @@ Then you can run:
   - `binny check` to verify all configured tools are installed, return exit code 1 if any are missing or inconsistent
   - `binny update [name...]` to update any pinned versions in the configuration with the latest available versions (and within any given constraints)
   - `binny list` to list all tools in the configuration and the installed store
+  - `binny path NAME` to print the absolute path of an installed tool, for scripts such as `$(binny path NAME)`
   - `binny cache list` and `binny cache delete` to see and remove what the shared cache holds (see [Shared cache](#shared-cache))
 
 By default, tools are installed in a `.tool` directory in the current working directory. This can be configured via the `store.root` option (e.g., to use `~/.tool` for a user-wide install).
