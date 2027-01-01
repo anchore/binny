@@ -16,7 +16,7 @@ require (
 	github.com/charmbracelet/bubbles v1.0.1
 	github.com/charmbracelet/bubbletea v1.3.11
 	github.com/charmbracelet/lipgloss v1.1.1
-	github.com/creack/pty v1.1.24
+	github.com/creack/pty v1.1.25
 	github.com/cyphar/filepath-securejoin v0.7.0
 	github.com/gabriel-vasile/mimetype v1.4.17
 	github.com/gkampitakis/go-snaps v0.5.26
